@@ -12,7 +12,7 @@
    ```
    需要 Git 与 Python 3.9+；若缺少 Git，可按 macOS 提示安装 Command Line Tools（xcode-select --install）。Python 可通过 python.org 安装。初始化不联网、不安装软件、不自动提交、不配置远程、不上传。
 3. 到 https://obsidian.md/ 安装 Obsidian，选择「打开本地文件夹作为仓库」，选择该根目录。打开本页。
-4. Codex Desktop 中打开同一个本地文件夹作为独立项目；仓库内附带 .agents/skills/personal-knowledge-management/SKILL.md。可以直接请求使用 $personal-knowledge-management。如版本没有自动发现，请明确指示读取该 SKILL.md 和根目录 AGENTS.md。无需复制到公司项目或全局安装。
+4. Codex Desktop 中打开同一个本地文件夹作为独立项目；运行 `bash scripts/install-skill.sh` 安装或更新全局 Skill。唯一源码在 skills/personal-knowledge-management/；本机知识库路径由安装脚本配置。多设备使用请参见 docs/多电脑同步指南.md。
 5. 进入 Obsidian 设置 → 核心插件 → 模板，启用并选定 08-Templates 文件夹；也可直接复制模板。模板中日期采用 Obsidian 内置变量，直接复制时请手填。
 
 ## 知识入口
