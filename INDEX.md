@@ -13,6 +13,7 @@
 - [[01-Android/Architecture/MVVM/MVVM状态管理检查]]
 - [[01-Android/Performance/ANR/ANR治理路线]]
 - [[01-Android/Performance/ANR/ANR证据分析清单]]
+- [[01-Android/Performance/Memory/Android内存泄漏检测与修复验证]]
 - [[01-Android/Performance/Memory/Fragment生命周期检查]]
 - [[01-Android/Performance/Memory/GC Root与对象可达性]]
 - [[01-Android/Performance/Memory/内存治理路线]]
@@ -20,6 +21,7 @@
 ## 02-AI
 
 - [[02-AI/AI-Coding/AI辅助研发工作流]]
+- [[02-AI/AI-Coding/Android AI工程配置模板]]
 
 ## 06-CaseLibrary
 

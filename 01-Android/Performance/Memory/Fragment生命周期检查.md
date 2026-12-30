@@ -1,7 +1,7 @@
 ---
 title: "Fragment 生命周期检查"
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-30
 status: reference
 tags: [android, memory, fragment]
 ---
@@ -15,3 +15,4 @@ Fragment 实例可能在 View 销毁后继续存活，实例字段不应长时�
 
 ## 关联知识
 - [[06-CaseLibrary/MemoryLeak/示例-Fragment绑定对象滞留]]
+- [[01-Android/Performance/Memory/Android内存泄漏检测与修复验证|区分 Binding 与 Adapter 两条持有路径]]

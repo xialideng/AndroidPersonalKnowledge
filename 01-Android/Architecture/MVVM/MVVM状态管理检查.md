@@ -1,7 +1,7 @@
 ---
 title: "MVVM 状态管理检查"
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-30
 status: reference
 tags: [android, mvvm, architecture]
 ---
@@ -13,3 +13,4 @@ tags: [android, mvvm, architecture]
 
 ## 关联知识
 - [[01-Android/Architecture/MVI/MVVM到MVI渐进式演进]]
+- [[02-AI/AI-Coding/Android AI工程配置模板|MVVM 页面与公共组件模板]]

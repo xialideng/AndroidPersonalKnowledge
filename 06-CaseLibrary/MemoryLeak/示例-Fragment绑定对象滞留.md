@@ -1,7 +1,7 @@
 ---
 title: "示例：Fragment 绑定对象滞留"
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-30
 status: reference
 tags: [case, memory, fragment]
 ---
@@ -27,3 +27,4 @@ override fun onDestroyView() {
 ## 关联知识
 - [[01-Android/Performance/Memory/Fragment生命周期检查]]
 - [[01-Android/Performance/Memory/GC Root与对象可达性]]
+- [[01-Android/Performance/Memory/Android内存泄漏检测与修复验证|修复后的对照实验与验收记录]]

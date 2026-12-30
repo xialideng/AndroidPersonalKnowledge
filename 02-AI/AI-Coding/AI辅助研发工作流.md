@@ -1,7 +1,7 @@
 ---
 title: "AI 辅助研发工作流"
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-30
 status: reference
 tags: [ai, codex, workflow]
 ---
@@ -20,3 +20,4 @@ tags: [ai, codex, workflow]
 ## 关联知识
 - [[01-Android/Performance/Memory/内存治理路线]]
 - [[01-Android/Performance/ANR/ANR治理路线]]
+- [[02-AI/AI-Coding/Android AI工程配置模板|新项目接入、组件复用与质量门禁]]
